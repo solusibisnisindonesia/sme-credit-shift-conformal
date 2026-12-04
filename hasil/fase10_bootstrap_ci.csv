@@ -1,0 +1,6 @@
+klaim,titik,ci_low,ci_high
+German: EC(0.5)-EC(cost-optimal),0.3467,0.1799,0.5334
+Coverage standar (shift),0.8896,0.8814,0.8976
+Coverage berbobot-dispersi (shift),0.915,0.908,0.9217
+PR-AUC transfer 1yr->5yr (HistGB),0.4502,0.4024,0.4984
+"PR-AUC in-dataset 5yr (HistGB, referensi)",0.7687,,

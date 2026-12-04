@@ -1,0 +1,9 @@
+{
+ "protokol": "identik fase6 (ensemble raw HistGB/RF/LogReg, Xind/Xca/X5)",
+ "biaya": "FN:FP:REV=5:1:1",
+ "alpha": 0.1,
+ "members": 18,
+ "bootstrap_B": 1000,
+ "seed": 42,
+ "ts": "2026-12-04 16:22:21"
+}

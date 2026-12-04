@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or its result tables, please cite it as below."
+title: "Cost-Sensitive Credit Risk Prediction for SMEs under Distribution Shift: When Do Calibration and Conformal Guarantees Hold?"
+type: software
+authors:
+  - family-names: "Siregar"
+    given-names: "Muhammad Noor Hasan"
+    orcid: "https://orcid.org/0000-0001-5160-1656"
+    affiliation: "Program Studi Bisnis Digital, Fakultas Ekonomi, Universitas Graha Nusantara, Padangsidimpuan, North Sumatra, Indonesia"
+repository-code: "https://github.com/<AKUN-ANDA>/<NAMA-REPO>"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-04"
+keywords:
+  - credit risk
+  - small and medium enterprises
+  - cost-sensitive learning
+  - conformal prediction
+  - calibration
+  - distribution shift
+abstract: >-
+  Experiment code, configuration, result tables and execution logs for a study
+  of cost-sensitive, calibrated and conformal credit-risk prediction for SME/company
+  data under a cross-horizon distribution-shift proxy. All experiments run on four
+  public CC BY 4.0 UCI datasets with a fixed seed; running the pipeline reproduces
+  the published result tables.

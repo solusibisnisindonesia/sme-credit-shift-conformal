@@ -1,0 +1,16 @@
+Figur -> C:\Users\mnoor\Riset-2027\eksperimen\scripts\..\hasil\figur\fig3_reliability.png
+  series  mean_pred  obs_freq   n
+     Raw     0.0000    0.0000 137
+     Raw     0.0000    0.0000 136
+     Raw     0.0000    0.0000 136
+     Raw     0.0000    0.0000 137
+     Raw     0.0000    0.0000 136
+     Raw     0.0000    0.0000 136
+     Raw     0.0000    0.0000 137
+     Raw     0.0000    0.0147 136
+     Raw     0.0002    0.0515 136
+     Raw     0.1351    0.2555 137
+Isotonic     0.0000    0.0000 933
+Isotonic     0.0136    0.0127 158
+Isotonic     0.0328    0.0000   1
+Isotonic     0.1426    0.1544 272

@@ -1,0 +1,13 @@
+setup,sinyal,AUC_deteksi_error,n,base_error
+in-dist (1yr),dispersi ensemble (u),0.679,1389,0.0288
+in-dist (1yr),margin ensemble (1-|2p-1|),0.7536,1389,0.0288
+in-dist (1yr),entropi ensemble,0.7536,1389,0.0288
+in-dist (1yr),margin model tunggal (1-|2p-1|),0.932,1389,0.0209
+in-dist (1yr),SELISIH AUC (u - margin ensemble) [95% CI],"-0.0746 [-0.0995, -0.0512]",1389,
+in-dist (1yr),"Spearman(u, margin ensemble)",0.9748,1389,
+shift (5yr),dispersi ensemble (u),0.8128,5850,0.0685
+shift (5yr),margin ensemble (1-|2p-1|),0.8559,5850,0.0685
+shift (5yr),entropi ensemble,0.8559,5850,0.0685
+shift (5yr),margin model tunggal (1-|2p-1|),0.8866,5850,0.0665
+shift (5yr),SELISIH AUC (u - margin ensemble) [95% CI],"-0.0431 [-0.0512, -0.0345]",5850,
+shift (5yr),"Spearman(u, margin ensemble)",0.9758,5850,

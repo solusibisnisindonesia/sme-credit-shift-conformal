@@ -1,0 +1,4 @@
+strategi,threshold,expected_cost,regret_vs_best
+threshold 0.5,,0.9566666666666667,0.3466666666666667
+ROC-optimal (Youden),,0.6966666666666667,0.08666666666666667
+cost-optimal (1/6),0.16666666666666666,0.61,0.0

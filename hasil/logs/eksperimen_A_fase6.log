@@ -1,0 +1,12 @@
+[calib       ] dispersi u: mean=0.1815 std=0.0873 min=0.0038 max=0.4594
+[in-dist(1yr)] dispersi u: mean=0.1788 std=0.0870 min=0.0047 max=0.4504
+[shift(5yr)  ] dispersi u: mean=0.1902 std=0.0967 min=0.0008 max=0.4602
+[in-dist(1yr)] AUC(dispersi -> deteksi error) = 0.679 | base error-rate 0.029
+[shift(5yr)  ] AUC(dispersi -> deteksi error) = 0.813 | base error-rate 0.069
+
+=== Konformal: standar vs berbobot-dispersi (target coverage 0.90) ===
+           metode        setup  coverage  minority  abstain
+          standar in-dist(1yr)  0.911447  0.851852 0.375810
+          standar   shift(5yr)  0.889573  0.911765 0.359316
+berbobot-dispersi in-dist(1yr)  0.902808  0.888889 0.527718
+berbobot-dispersi   shift(5yr)  0.914872  0.936275 0.551111

@@ -1,0 +1,9 @@
+skema,alpha_terbesar_capai_0.90,coverage,minority,review_rate_minimum,exp_cost
+"ensemble, standar",0.08,0.9089,0.951,0.5477,0.6525
+"ensemble, berbobot-u",0.11,0.9074,0.9363,0.56,0.6518
+"ensemble, u diacak (kontrol)",0.09,0.9108,0.9632,0.9224,0.981
+"model tunggal, standar",0.07,0.919,0.9461,0.3916,0.4877
+"ensemble, standar | coverage pada review_rate=0.55 (interpolasi)",,0.8175,,0.55,
+"ensemble, berbobot-u | coverage pada review_rate=0.55 (interpolasi)",,0.9038,,0.55,
+"ensemble, u diacak (kontrol) | coverage pada review_rate=0.55 (interpolasi)",,0.4644,,0.55,
+"model tunggal, standar | coverage pada review_rate=0.55 (interpolasi)",,0.4444,,0.55,

@@ -1,0 +1,6 @@
+DATASET: Taiwanese Bankruptcy | n_train 4773 | n_test 2046 | pos-rate test 0.032
+               model  roc_auc   pr_auc    brier  gmean@0.5  fit_s
+HistGradientBoosting 0.959137 0.480530 0.024417   0.491370   1.19
+       Random Forest 0.950693 0.425234 0.023384   0.388659   2.41
+   Logistic (scaled) 0.884060 0.274896 0.089432   0.791532   0.10
+SAVED: C:\Users\mnoor\Riset-2027\eksperimen\scripts\..\hasil\baseline_A_taiwanese.csv

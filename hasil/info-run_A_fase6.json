@@ -1,0 +1,8 @@
+{
+ "members": 18,
+ "bootstrap": true,
+ "families": "HistGB/RF/LogReg",
+ "alpha": 0.1,
+ "seed": 42,
+ "ts": "2026-12-04 16:13:57"
+}

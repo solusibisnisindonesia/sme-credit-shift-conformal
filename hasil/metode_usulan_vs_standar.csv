@@ -1,0 +1,8 @@
+metode,setup,coverage,minority_coverage,abstain,avg_setsize
+standar (split kelas-conditional),in-distribusi (1yr→1yr),0.9157667386609071,0.8888888888888888,0.0,0.9899208063354932
+standar (split kelas-conditional),transfer (1yr→5yr),0.8764102564102564,0.7328431372549019,0.0,0.9897435897435898
+proposed: dispersi-ternormalisasi,in-distribusi (1yr→1yr),0.9157667386609071,0.8888888888888888,0.0,0.9899208063354932
+proposed: dispersi-ternormalisasi,transfer (1yr→5yr),0.8764102564102564,0.7328431372549019,0.0,0.9897435897435898
+abstensi low-conf tau=0.5,transfer (1yr→5yr),,,0.0,
+abstensi low-conf tau=0.6,transfer (1yr→5yr),,,0.0018803418803418803,
+abstensi low-conf tau=0.7,transfer (1yr→5yr),,,0.004273504273504274,

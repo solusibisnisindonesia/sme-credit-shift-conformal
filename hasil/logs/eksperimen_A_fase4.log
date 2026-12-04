@@ -1,0 +1,5 @@
+Target coverage = 0.90 (konformal kelas-conditional, split)
+                      setup  coverage  minority_coverage  abstain  avg_setsize
+in-distribusi (1year→1year)  0.915767           0.888889 0.000000     0.989921
+     transfer (1year→5year)  0.876410           0.732843 0.000000     0.989744
+   in-dataset (5year→5year)  0.896581           0.895706 0.082051     1.082051

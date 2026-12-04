@@ -1,0 +1,10 @@
+metrik,nilai
+Brier (raw),0.0266282308893639
+Brier (kalibrasi isotonic),0.02346659944670293
+ECE (raw),0.02545104565080607
+ECE (kalibrasi isotonic),0.011844298536260976
+ROC-AUC (raw),0.9555096418732782
+PR-AUC (raw),0.4350111949186991
+Konformal coverage (target 0.90),0.9171554252199413
+Tingkat abstensi (set 2 kelas),0.09164222873900293
+Coverage kelas minoritas,0.9545454545454546

@@ -1,0 +1,2 @@
+skema,coverage,ci_low,ci_high,minority,abstain,empty
+"model tunggal HistGB, konformal standar",0.8764,0.8675,0.8841,0.7328,0.0,0.0103

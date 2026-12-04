@@ -1,0 +1,6 @@
+=== Pembanding konformal (shift 1yr->5yr, target 0.90) ===
+                         skema  coverage  minority  abstain  empty  exp_cost
+   standar (class-conditional)    0.8896    0.9118   0.3593 0.0000    0.4944
+ standar + cost-decision layer    0.8896    0.9118   0.3593 0.0000    0.5274
+cost-weighted CC (bobot biaya)    0.8862    0.9118   0.3417 0.0000    0.4802
+    berbobot-dispersi (usulan)    0.9149    0.9363   0.5511 0.0147    0.6513

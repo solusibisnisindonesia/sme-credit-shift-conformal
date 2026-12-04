@@ -1,0 +1,298 @@
+{
+ "doi": [
+  [
+   "10.1080/00472778.2022.2135718",
+   "OK",
+   "2022",
+   "Revisiting SME default predictors: The Omega Score"
+  ],
+  [
+   "10.3390/math14091467",
+   "OK",
+   "2026",
+   "Integrating Sequential Hybrid Oversampling with Decision-Theoretic Thr"
+  ],
+  [
+   "10.1016/j.elerap.2024.101428",
+   "OK",
+   "2024",
+   "Profit-sensitive machine learning classification with explanations in "
+  ],
+  [
+   "10.1007/s10479-021-04366-9",
+   "CEK-JUDUL",
+   "2021",
+   "An ensemble machine learning approach for forecasting credit risk of a"
+  ],
+  [
+   "10.3390/risks12110174",
+   "OK",
+   "2024",
+   "Credit Risk Prediction Using Machine Learning and Deep Learning: A Stu"
+  ],
+  [
+   "10.1007/s10479-024-06134-x",
+   "OK",
+   "2024",
+   "Prediction of bank credit worthiness through credit risk analysis: an "
+  ],
+  [
+   "10.4018/irmj.400759",
+   "OK",
+   "2026",
+   "Credit Scoring Prediction for Small and Medium-Sized Enterprises Based"
+  ],
+  [
+   "10.1109/mis.2020.2972791",
+   "OK",
+   "2020",
+   "Domain Adaptation Learning Based on Structural Similarity Weighted Mea"
+  ],
+  [
+   "10.1109/access.2026.3702666",
+   "OK",
+   "2026",
+   "Uncertainty-Aware Financial Forecasting: Leveraging Conformal Predicti"
+  ],
+  [
+   "10.1080/26437015.2024.2430573",
+   "OK",
+   "2024",
+   "Practical insights into predicting defaults in small and medium-sized "
+  ],
+  [
+   "10.1504/ijbaaf.2026.155774",
+   "OK",
+   "2026",
+   "Predicting SME loan default with machine learning: evidence from bank-"
+  ],
+  [
+   "10.1198/016214506000001437",
+   "OK",
+   "2007",
+   "Strictly Proper Scoring Rules, Prediction, and Estimation"
+  ],
+  [
+   "10.48550/arxiv.1706.04599",
+   "OK",
+   "2017",
+   "On Calibration of Modern Neural Networks"
+  ],
+  [
+   "10.2307/25148625",
+   "OK",
+   "2004",
+   "Design Science in Information Systems Research1"
+  ],
+  [
+   "10.24432/C5NC77",
+   "OK",
+   "1994",
+   "Statlog (German Credit Data)"
+  ],
+  [
+   "10.69987/jacs.2024.40606",
+   "OK",
+   "2024",
+   "A Model-Risk-Friendly Probability of Default Workflow: Calibration, Di"
+  ],
+  [
+   "10.3390/make8100308",
+   "OK",
+   "2026",
+   "From Credit Scoring to Governed Decision Systems: Integrating Predicti"
+  ],
+  [
+   "10.1016/j.knosys.2021.106963",
+   "OK",
+   "2021",
+   "How to identify early defaults in online lending: A cost-sensitive mul"
+  ],
+  [
+   "10.1016/j.eswa.2022.118158",
+   "OK",
+   "2022",
+   "A focal-aware cost-sensitive boosted tree for imbalanced credit scorin"
+  ],
+  [
+   "10.1016/j.eswa.2022.116889",
+   "OK",
+   "2022",
+   "Assessing credit risk of commercial customers using hybrid machine lea"
+  ],
+  [
+   "10.3390/ijfs9030039",
+   "OK",
+   "2021",
+   "Financial Inclusion in Emerging Economies: The Application of Machine "
+  ],
+  [
+   "10.1145/1102351.1102430",
+   "OK",
+   "2005",
+   "Predicting good probabilities with supervised learning"
+  ],
+  [
+   "10.18421/tem71-08",
+   "OK",
+   "2018",
+   "Cost-Sensitive Learning from Imbalanced Datasets for Retail Credit Ris"
+  ],
+  [
+   "10.1136/bmj.n71",
+   "OK",
+   "2021",
+   "The PRISMA 2020 statement: an updated guideline for reporting systemat"
+  ],
+  [
+   "10.5195/jmla.2021.962",
+   "OK",
+   "2021",
+   "PRISMA-S: an extension to the PRISMA statement for reporting literatur"
+  ],
+  [
+   "10.1504/ijcee.2021.118475",
+   "OK",
+   "2021",
+   "Ensemble margin resampling approach for a cost sensitive credit scorin"
+  ],
+  [
+   "10.1007/s40747-025-02192-1",
+   "OK",
+   "2025",
+   "Credit risk prediction and heterogeneity analysis for SMEs based on la"
+  ],
+  [
+   "10.1007/s00521-022-07472-2",
+   "OK",
+   "2022",
+   "Machine learning-driven credit risk: a systemic review"
+  ],
+  [
+   "10.48550/arxiv.2607.27143",
+   "OK",
+   "2026",
+   "Cost-Sensitive Conformal Prediction and Human-in-the-Loop Abstention f"
+  ],
+  [
+   "10.3390/jrfm16120496",
+   "OK",
+   "2023",
+   "Machine Learning for Enhanced Credit Risk Assessment: An Empirical App"
+  ],
+  [
+   "10.3389/frai.2022.868232",
+   "OK",
+   "2022",
+   "Credit Risk Modeling Using Transfer Learning and Domain Adaptation"
+  ],
+  [
+   "10.1109/bigdata66926.2025.11401773",
+   "OK",
+   "2025",
+   "A Reliable Decision Support Framework for SME Default Prediction Using"
+  ],
+  [
+   "10.24432/C5F600",
+   "OK",
+   "2016",
+   "Polish Companies Bankruptcy"
+  ],
+  [
+   "10.24432/C5004D",
+   "OK",
+   "2020",
+   "Taiwanese Bankruptcy Prediction"
+  ],
+  [
+   "10.48084/etasr.17479",
+   "OK",
+   "2026",
+   "A Hybrid Decision Tree Deep Neural Network (DT-DNN) Model with Quadrat"
+  ],
+  [
+   "10.1007/s10479-022-04518-5",
+   "OK",
+   "2022",
+   "Forecasting SMEs’ credit risk in supply chain finance with a sampling "
+  ],
+  [
+   "10.1111/poms.13634",
+   "OK",
+   "2022",
+   "Credit Rating Prediction Through Supply Chains: A Machine Learning App"
+  ],
+  [
+   "10.1038/s41598-025-89880-7",
+   "OK",
+   "2025",
+   "Example dependent cost sensitive learning based selective deep ensembl"
+  ],
+  [
+   "10.1038/s41598-021-98361-6",
+   "OK",
+   "2021",
+   "Loan default prediction of Chinese P2P market: a machine learning meth"
+  ],
+  [
+   "10.24432/C55S3H",
+   "OK",
+   "2009",
+   "Default of Credit Card Clients"
+  ],
+  [
+   "10.1109/access.2021.3083490",
+   "OK",
+   "2021",
+   "A Novel Method for Credit Scoring Based on Cost-Sensitive Neural Netwo"
+  ],
+  [
+   "10.1080/02664763.2019.1643829",
+   "OK",
+   "2019",
+   "A descriptive study of variable discretization and cost-sensitive logi"
+  ],
+  [
+   "10.1109/icsp54964.2022.9778636",
+   "OK",
+   "2022",
+   "Credit Decision System for Micro, Small and Medium Enterprises (MSMEs)"
+  ],
+  [
+   "10.1186/s40854-024-00695-3",
+   "OK",
+   "2025",
+   "Domain adaptation-based multistage ensemble learning paradigm for cred"
+  ],
+  [
+   "10.1016/j.dsm.2023.04.003",
+   "OK",
+   "2023",
+   "Explainable prediction of loan default based on machine learning model"
+  ]
+ ],
+ "sitasi_tanpa_entri": [
+  [
+   "Chang",
+   "2024"
+  ],
+  [
+   "PRISMA",
+   "2020"
+  ]
+ ],
+ "entri_tak_dikutip": [
+  [
+   "Ore",
+   "2018"
+  ],
+  [
+   "Tomczak",
+   "2016"
+  ],
+  [
+   "UCI",
+   "2020"
+  ]
+ ]
+}

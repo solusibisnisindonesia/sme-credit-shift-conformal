@@ -1,0 +1,9 @@
+                                                                      skema  alpha_terbesar_capai_0.90  coverage  minority  review_rate_minimum  exp_cost
+                                                          ensemble, standar                       0.08    0.9089    0.9510               0.5477    0.6525
+                                                       ensemble, berbobot-u                       0.11    0.9074    0.9363               0.5600    0.6518
+                                               ensemble, u diacak (kontrol)                       0.09    0.9108    0.9632               0.9224    0.9810
+                                                     model tunggal, standar                       0.07    0.9190    0.9461               0.3916    0.4877
+           ensemble, standar | coverage pada review_rate=0.55 (interpolasi)                        NaN    0.8175       NaN               0.5500       NaN
+        ensemble, berbobot-u | coverage pada review_rate=0.55 (interpolasi)                        NaN    0.9038       NaN               0.5500       NaN
+ensemble, u diacak (kontrol) | coverage pada review_rate=0.55 (interpolasi)                        NaN    0.4644       NaN               0.5500       NaN
+      model tunggal, standar | coverage pada review_rate=0.55 (interpolasi)                        NaN    0.4444       NaN               0.5500       NaN

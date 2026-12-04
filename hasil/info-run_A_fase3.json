@@ -1,0 +1,22 @@
+{
+ "seed": 42,
+ "imputasi": "median",
+ "dedup": "ya",
+ "ts": "2026-12-04 16:10:40",
+ "transfer": {
+  "setup": "train 1year -> test 5year",
+  "n_train": 6945,
+  "n_test": 5850,
+  "pos_rate_train": 0.039,
+  "pos_rate_test": 0.0697,
+  "roc_auc": 0.8935,
+  "pr_auc": 0.4502,
+  "brier": 0.0584
+ },
+ "dalam_dataset_5year": {
+  "setup": "dalam-dataset 5year",
+  "roc_auc": 0.954,
+  "pr_auc": 0.7687,
+  "brier": 0.0303
+ }
+}

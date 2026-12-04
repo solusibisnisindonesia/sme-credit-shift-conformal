@@ -1,0 +1,12 @@
+Taiwanese   Logistic      ROC-AUC 0.8842±0.0306 | PR-AUC 0.3429±0.0664
+Taiwanese   RandomForest  ROC-AUC 0.9373±0.0125 | PR-AUC 0.4235±0.0504
+Taiwanese   HistGB        ROC-AUC 0.9391±0.0132 | PR-AUC 0.4837±0.0588
+Taiwanese   LightGBM      ROC-AUC 0.9346±0.0167 | PR-AUC 0.5140±0.0778
+Taiwanese   XGBoost       ROC-AUC 0.9337±0.0131 | PR-AUC 0.4778±0.0684
+Polish-1yr  Logistic      ROC-AUC 0.7290±0.0337 | PR-AUC 0.1239±0.0229
+Polish-1yr  RandomForest  ROC-AUC 0.9131±0.0207 | PR-AUC 0.5224±0.0851
+Polish-1yr  HistGB        ROC-AUC 0.9551±0.0141 | PR-AUC 0.7492±0.0552
+Polish-1yr  LightGBM      ROC-AUC 0.9570±0.0148 | PR-AUC 0.7749±0.0557
+Polish-1yr  XGBoost       ROC-AUC 0.9495±0.0174 | PR-AUC 0.7648±0.0614
+
+SAVED repeated_cv_model.csv

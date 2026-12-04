@@ -1,0 +1,6 @@
+normalisasi,coverage_mean,coverage_sd,minority_mean,abstain_mean,cost_mean,frac_fold_cov>=0.90
+constante (standar),0.8792,0.013,0.9268,0.5096,0.6509,0.0
+dispersi u (usulan),0.8934,0.0162,0.9296,0.6113,0.7312,0.4
+entropi,0.8792,0.013,0.9268,0.5096,0.6509,0.0
+margin 1-|2p-1|,0.8792,0.013,0.9268,0.5096,0.6509,0.0
+u diacak (kontrol),0.8969,0.0135,0.9435,0.8665,0.9707,0.4

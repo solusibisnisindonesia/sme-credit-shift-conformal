@@ -1,0 +1,20 @@
+=== A. Pembanding model ===
+   dataset        model  roc_auc  pr_auc  brier  gmean@0.5  fit_s
+ Taiwanese     Logistic   0.8841  0.2749 0.0894     0.7915    0.1
+ Taiwanese RandomForest   0.9507  0.4252 0.0234     0.3887    2.5
+ Taiwanese       HistGB   0.9591  0.4805 0.0244     0.4914    1.4
+ Taiwanese     LightGBM   0.9560  0.5449 0.0232     0.6013    1.7
+ Taiwanese      XGBoost   0.9502  0.4905 0.0260     0.5998    1.9
+Polish-1yr     Logistic   0.7227  0.1520 0.2069     0.6488    0.1
+Polish-1yr RandomForest   0.8820  0.4790 0.0285     0.2940    2.5
+Polish-1yr       HistGB   0.9396  0.7122 0.0196     0.6667    1.2
+Polish-1yr     LightGBM   0.9448  0.7315 0.0195     0.7104    1.2
+Polish-1yr      XGBoost   0.9243  0.7106 0.0194     0.7352    1.3
+
+=== B. Ablation (shift 1yr->5yr) ===
+                                konfigurasi    ECE  Brier  exp_cost  coverage  minority  abstain  empty
+                       C0 base raw (thr .5) 0.0634 0.0631    0.3248       NaN       NaN      NaN    NaN
+                    C1 + kalibrasi (thr .5) 0.0348 0.0493    0.2525       NaN       NaN      NaN    NaN
+C1b + kalibrasi & ambang cost-optimal (1/6) 0.0348 0.0493    0.2099       NaN       NaN      NaN    NaN
+                     C2 + konformal standar 0.0943 0.0590    0.6007    0.8848    0.9363   0.4677 0.0000
+           C3 + konformal berbobot (usulan) 0.0943 0.0590    0.6832    0.9135    0.9412   0.5851 0.0154

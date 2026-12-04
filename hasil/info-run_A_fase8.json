@@ -1,0 +1,6 @@
+{
+ "cv": "RepeatedStratifiedKFold(5x3)",
+ "normalize": false,
+ "seed": 42,
+ "ts": "2026-12-04 16:21:13"
+}

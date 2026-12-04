@@ -1,0 +1,6 @@
+konfigurasi,ECE,Brier,exp_cost,coverage,minority,abstain,empty
+C0 base raw (thr .5),0.0634,0.0631,0.3248,,,,
+C1 + kalibrasi (thr .5),0.0348,0.0493,0.2525,,,,
+C1b + kalibrasi & ambang cost-optimal (1/6),0.0348,0.0493,0.2099,,,,
+C2 + konformal standar,0.0943,0.059,0.6007,0.8848,0.9363,0.4677,0.0
+C3 + konformal berbobot (usulan),0.0943,0.059,0.6832,0.9135,0.9412,0.5851,0.0154

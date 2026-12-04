@@ -1,0 +1,7 @@
+{
+ "tujuan": "kontrol spesifisitas normalisasi dispersi",
+ "alpha": 0.1,
+ "bootstrap": 1000,
+ "seed": 42,
+ "ts": "2026-12-04 16:29:52"
+}

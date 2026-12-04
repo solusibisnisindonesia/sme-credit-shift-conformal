@@ -1,0 +1,7 @@
+{
+ "tujuan": "memisahkan prior shift dari shift kondisional",
+ "alpha": 0.1,
+ "members": 18,
+ "seed": 42,
+ "ts": "2026-12-04 16:22:53"
+}

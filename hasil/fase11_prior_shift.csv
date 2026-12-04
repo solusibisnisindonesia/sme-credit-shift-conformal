@@ -1,0 +1,9 @@
+uji,nilai
+prior positif (calib/sumber),0.0393
+prior positif (test/target),0.0697
+rasio odds target/sumber,1.8304
+coverage konformal standar,0.8896
+coverage konformal label-shift,0.8862
+minoritas (standar / label-shift),0.9118 / 0.9118
+PR-AUC transfer (prevalensi asli),0.4682
+"PR-AUC transfer (prevalensi sumber, kontrol prior)",0.4684

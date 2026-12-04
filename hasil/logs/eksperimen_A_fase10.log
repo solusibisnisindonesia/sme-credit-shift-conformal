@@ -1,0 +1,48 @@
+=== CHECK konsistensi dgn manuskrip ===
+konformal standar shift : 0.8896 (manuskrip 0.8896)
+konformal berbobot shift: 0.9149 (manuskrip 0.9149)
+German EC(0.5)=0.9567 EC(opt)=0.6100 diff=0.3467 (manuskrip 0.9567/0.6100/0.3467)
+PR-AUC in-dataset 5yr=0.7687 | transfer=0.4502 (manuskrip 0.7687/0.4502)
+
+=== A. Trade-off anggaran ===
+               policy  budget  exp_cost                          note
+     — tanpa abstensi    0.00    0.2569 kalibrasi+ambang cost-optimal
+     — tanpa abstensi    0.00    0.2954                 threshold 0.5
+        acak (random)    0.05    0.2904    review menyelesaikan kasus
+        acak (random)    0.10    0.3304    review menyelesaikan kasus
+        acak (random)    0.20    0.4041    review menyelesaikan kasus
+        acak (random)    0.30    0.4790    review menyelesaikan kasus
+        acak (random)    0.40    0.5503    review menyelesaikan kasus
+        acak (random)    0.50    0.6304    review menyelesaikan kasus
+    margin (1-|2p-1|)    0.05    0.2496    review menyelesaikan kasus
+    margin (1-|2p-1|)    0.10    0.2509    review menyelesaikan kasus
+    margin (1-|2p-1|)    0.20    0.3099    review menyelesaikan kasus
+    margin (1-|2p-1|)    0.30    0.3621    review menyelesaikan kasus
+    margin (1-|2p-1|)    0.40    0.4415    review menyelesaikan kasus
+    margin (1-|2p-1|)    0.50    0.5330    review menyelesaikan kasus
+dispersi ensemble (u)    0.05    0.2651    review menyelesaikan kasus
+dispersi ensemble (u)    0.10    0.2648    review menyelesaikan kasus
+dispersi ensemble (u)    0.20    0.3171    review menyelesaikan kasus
+dispersi ensemble (u)    0.30    0.3829    review menyelesaikan kasus
+dispersi ensemble (u)    0.40    0.4573    review menyelesaikan kasus
+dispersi ensemble (u)    0.50    0.5393    review menyelesaikan kasus
+     ambigu konformal    0.05    0.2867    review menyelesaikan kasus
+     ambigu konformal    0.10    0.3248    review menyelesaikan kasus
+     ambigu konformal    0.20    0.4065    review menyelesaikan kasus
+     ambigu konformal    0.30    0.4877    review menyelesaikan kasus
+     ambigu konformal    0.40    0.5726    review menyelesaikan kasus
+     ambigu konformal    0.50    0.6651    review menyelesaikan kasus
+
+=== B. Bootstrap CI ===
+                                    klaim  titik  ci_low  ci_high
+         German: EC(0.5)-EC(cost-optimal) 0.3467  0.1799   0.5334
+                 Coverage standar (shift) 0.8896  0.8814   0.8976
+       Coverage berbobot-dispersi (shift) 0.9150  0.9080   0.9217
+        PR-AUC transfer 1yr->5yr (HistGB) 0.4502  0.4024   0.4984
+PR-AUC in-dataset 5yr (HistGB, referensi) 0.7687     NaN      NaN
+
+=== C. Pembanding konformal ===
+                                 skema  coverage  minority  abstain  empty  exp_cost
+ konformal standar (class-conditional)    0.8896    0.9118   0.3593 0.0000    0.4944
+konformal cost-sensitive (Singh-style)    0.8540    0.0000   0.0000 0.1174    0.2602
+  konformal berbobot-dispersi (usulan)    0.9149    0.9363   0.5511 0.0147    0.6513

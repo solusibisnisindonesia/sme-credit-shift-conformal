@@ -1,0 +1,2 @@
+setup,n_train,n_test,pos_rate_train,pos_rate_test,roc_auc,pr_auc,brier
+train 1year -> test 5year,6945,5850,0.039,0.0697,0.8935,0.4502,0.0584

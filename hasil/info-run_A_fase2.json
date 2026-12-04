@@ -1,0 +1,9 @@
+{
+ "bagian1_dataset": "Taiwanese (n_train 4091/cal 1364/test 1364)",
+ "bagian2_dataset": "German (n_train 700/test 300)",
+ "alpha_conformal": 0.1,
+ "C_FN": 5.0,
+ "C_FP": 1.0,
+ "seed": 42,
+ "ts": "2026-12-04 16:10:27"
+}

@@ -1,0 +1,8 @@
+{
+ "skema": "RepeatedStratifiedKFold 3x5=15 fold",
+ "uji": "in-dist(1yr) & shift(5yr)",
+ "anggota_ensemble": 9,
+ "alpha": 0.1,
+ "seed": 42,
+ "ts": "2026-12-04 16:25:02"
+}

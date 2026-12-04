@@ -1,0 +1,10 @@
+metrik,mean,sd
+ECE_raw_indist,0.1209,0.0063
+ECE_cal_indist,0.0072,0.0031
+coverage_std_shift,0.8791,0.0131
+coverage_wgt_shift,0.8934,0.0162
+minority_wgt_shift,0.9296,0.0484
+abstain_std_shift,0.5096,0.15
+PR_AUC_shift,0.4153,0.033
+EC_thr05_shift,0.2835,0.0193
+EC_costopt_shift,0.2561,0.0221

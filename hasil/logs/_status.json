@@ -1,0 +1,62 @@
+{
+ "audit_uci.py": {
+  "exit": 0,
+  "detik": 3.4
+ },
+ "baseline_A.py": {
+  "exit": 0,
+  "detik": 6.4
+ },
+ "eksperimen_A_fase2.py": {
+  "exit": 0,
+  "detik": 4.4
+ },
+ "eksperimen_A_fase3.py": {
+  "exit": 0,
+  "detik": 13.2
+ },
+ "eksperimen_A_fase4.py": {
+  "exit": 0,
+  "detik": 6.1
+ },
+ "eksperimen_A_fase5.py": {
+  "exit": 0,
+  "detik": 28.6
+ },
+ "eksperimen_A_fase6.py": {
+  "exit": 0,
+  "detik": 162.5
+ },
+ "eksperimen_A_fase7.py": {
+  "exit": 0,
+  "detik": 49.3
+ },
+ "eksperimen_A_fase8.py": {
+  "exit": 0,
+  "detik": 386.4
+ },
+ "eksperimen_A_fase9.py": {
+  "exit": 0,
+  "detik": 17.9
+ },
+ "eksperimen_A_fase10.py": {
+  "exit": 0,
+  "detik": 49.8
+ },
+ "eksperimen_A_fase11.py": {
+  "exit": 0,
+  "detik": 32.2
+ },
+ "eksperimen_A_fase12.py": {
+  "exit": 0,
+  "detik": 128.9
+ },
+ "eksperimen_A_fase13.py": {
+  "exit": 0,
+  "detik": 33.5
+ },
+ "eksperimen_A_fase14.py": {
+  "exit": 0,
+  "detik": 27.5
+ }
+}

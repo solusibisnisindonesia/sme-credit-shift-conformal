@@ -1,0 +1,241 @@
+skema,alpha,coverage,minority,review_rate,exp_cost
+"ensemble, standar",0.01,0.9826,0.9706,0.7407,0.7663
+"ensemble, standar",0.02,0.972,0.9706,0.7248,0.761
+"ensemble, standar",0.03,0.9658,0.9706,0.7144,0.7568
+"ensemble, standar",0.04,0.9479,0.9706,0.6913,0.7516
+"ensemble, standar",0.05,0.9323,0.9706,0.673,0.7489
+"ensemble, standar",0.06,0.9243,0.9706,0.6624,0.7463
+"ensemble, standar",0.07,0.9191,0.9706,0.6569,0.746
+"ensemble, standar",0.08,0.9089,0.951,0.5477,0.6525
+"ensemble, standar",0.09,0.8973,0.951,0.5342,0.6506
+"ensemble, standar",0.1,0.8896,0.9118,0.3593,0.4944
+"ensemble, standar",0.11,0.8771,0.9118,0.3462,0.4937
+"ensemble, standar",0.12,0.8667,0.9118,0.3203,0.4783
+"ensemble, standar",0.13,0.8554,0.9118,0.3082,0.4774
+"ensemble, standar",0.14,0.8434,0.9118,0.2952,0.4764
+"ensemble, standar",0.15,0.8321,0.8922,0.2145,0.4125
+"ensemble, standar",0.16,0.8219,0.8922,0.2024,0.4106
+"ensemble, standar",0.17,0.8142,0.8873,0.1824,0.3997
+"ensemble, standar",0.18,0.8116,0.8873,0.1797,0.3995
+"ensemble, standar",0.19,0.8077,0.8873,0.1754,0.3991
+"ensemble, standar",0.2,0.8056,0.8873,0.16,0.3858
+"ensemble, standar",0.21,0.8027,0.8873,0.1571,0.3858
+"ensemble, standar",0.22,0.7961,0.8456,0.0713,0.3183
+"ensemble, standar",0.23,0.7899,0.8456,0.0646,0.3178
+"ensemble, standar",0.24,0.7821,0.8456,0.052,0.313
+"ensemble, standar",0.25,0.7776,0.8456,0.047,0.3125
+"ensemble, standar",0.26,0.7665,0.8456,0.035,0.3116
+"ensemble, standar",0.27,0.7603,0.8382,0.0135,0.2983
+"ensemble, standar",0.28,0.7533,0.8382,0.0062,0.2979
+"ensemble, standar",0.29,0.7391,0.8235,0.0244,0.3046
+"ensemble, standar",0.3,0.7256,0.8235,0.0385,0.3161
+"ensemble, standar",0.31,0.7171,0.7868,0.0745,0.3239
+"ensemble, standar",0.32,0.7074,0.7868,0.085,0.3309
+"ensemble, standar",0.33,0.6997,0.7868,0.093,0.3373
+"ensemble, standar",0.34,0.6897,0.7794,0.1082,0.3472
+"ensemble, standar",0.35,0.6812,0.7794,0.1174,0.353
+"ensemble, standar",0.36,0.6674,0.723,0.1667,0.3668
+"ensemble, standar",0.37,0.6583,0.723,0.1761,0.3745
+"ensemble, standar",0.38,0.6482,0.723,0.1865,0.3832
+"ensemble, standar",0.39,0.6371,0.7034,0.2132,0.3944
+"ensemble, standar",0.4,0.6232,0.7034,0.2272,0.4075
+"ensemble, standar",0.41,0.6082,0.6765,0.2624,0.4219
+"ensemble, standar",0.42,0.5985,0.6765,0.2721,0.4316
+"ensemble, standar",0.43,0.587,0.5956,0.3282,0.441
+"ensemble, standar",0.44,0.5764,0.5956,0.3391,0.4503
+"ensemble, standar",0.45,0.5629,0.5956,0.353,0.4624
+"ensemble, standar",0.46,0.5568,0.5907,0.3629,0.4679
+"ensemble, standar",0.47,0.5475,0.5907,0.3721,0.4771
+"ensemble, standar",0.48,0.5388,0.5686,0.3855,0.4858
+"ensemble, standar",0.49,0.5241,0.5686,0.4002,0.5005
+"ensemble, standar",0.5,0.5072,0.5294,0.4287,0.5174
+"ensemble, standar",0.51,0.4988,0.5294,0.4373,0.5251
+"ensemble, standar",0.52,0.4848,0.5294,0.4513,0.5391
+"ensemble, standar",0.53,0.4795,0.527,0.4569,0.5444
+"ensemble, standar",0.54,0.4624,0.527,0.474,0.5615
+"ensemble, standar",0.55,0.4508,0.4216,0.5128,0.5725
+"ensemble, standar",0.56,0.4417,0.4216,0.5224,0.5795
+"ensemble, standar",0.57,0.4308,0.4216,0.5335,0.5897
+"ensemble, standar",0.58,0.4229,0.3897,0.5455,0.5962
+"ensemble, standar",0.59,0.4082,0.3897,0.5603,0.6103
+"ensemble, standar",0.6,0.3933,0.3088,0.5868,0.6224
+"ensemble, berbobot-u",0.01,0.994,0.9706,0.8043,0.8183
+"ensemble, berbobot-u",0.02,0.9887,0.9706,0.7945,0.8121
+"ensemble, berbobot-u",0.03,0.9752,0.9706,0.781,0.8091
+"ensemble, berbobot-u",0.04,0.965,0.9706,0.7704,0.8077
+"ensemble, berbobot-u",0.05,0.953,0.9706,0.7581,0.806
+"ensemble, berbobot-u",0.06,0.9489,0.9706,0.7549,0.8063
+"ensemble, berbobot-u",0.07,0.94,0.9706,0.7465,0.806
+"ensemble, berbobot-u",0.08,0.9326,0.9608,0.6499,0.7162
+"ensemble, berbobot-u",0.09,0.9262,0.9608,0.6429,0.7152
+"ensemble, berbobot-u",0.1,0.9149,0.9363,0.5658,0.6513
+"ensemble, berbobot-u",0.11,0.9074,0.9363,0.56,0.6518
+"ensemble, berbobot-u",0.12,0.8954,0.9314,0.5263,0.6285
+"ensemble, berbobot-u",0.13,0.8848,0.9314,0.5173,0.6267
+"ensemble, berbobot-u",0.14,0.8768,0.9314,0.5104,0.6258
+"ensemble, berbobot-u",0.15,0.8677,0.9142,0.4554,0.5802
+"ensemble, berbobot-u",0.16,0.8617,0.9142,0.4513,0.58
+"ensemble, berbobot-u",0.17,0.8497,0.8995,0.3938,0.5296
+"ensemble, berbobot-u",0.18,0.8431,0.8995,0.3879,0.5292
+"ensemble, berbobot-u",0.19,0.835,0.8995,0.3841,0.5301
+"ensemble, berbobot-u",0.2,0.8272,0.8995,0.3785,0.5299
+"ensemble, berbobot-u",0.21,0.821,0.8995,0.3754,0.5309
+"ensemble, berbobot-u",0.22,0.8053,0.8946,0.352,0.5137
+"ensemble, berbobot-u",0.23,0.7986,0.8946,0.3484,0.515
+"ensemble, berbobot-u",0.24,0.7908,0.8701,0.313,0.4776
+"ensemble, berbobot-u",0.25,0.7764,0.8701,0.3062,0.4805
+"ensemble, berbobot-u",0.26,0.7655,0.8701,0.3003,0.4827
+"ensemble, berbobot-u",0.27,0.7595,0.8652,0.2814,0.4621
+"ensemble, berbobot-u",0.28,0.748,0.8652,0.2768,0.4643
+"ensemble, berbobot-u",0.29,0.7362,0.8627,0.2701,0.4656
+"ensemble, berbobot-u",0.3,0.7207,0.8627,0.266,0.4704
+"ensemble, berbobot-u",0.31,0.7106,0.8529,0.2571,0.4622
+"ensemble, berbobot-u",0.32,0.7041,0.8529,0.2564,0.465
+"ensemble, berbobot-u",0.33,0.6988,0.8529,0.2556,0.4672
+"ensemble, berbobot-u",0.34,0.6846,0.8137,0.2544,0.4557
+"ensemble, berbobot-u",0.35,0.6728,0.8137,0.2552,0.4603
+"ensemble, berbobot-u",0.36,0.6574,0.7721,0.2609,0.4463
+"ensemble, berbobot-u",0.37,0.6492,0.7721,0.2617,0.4499
+"ensemble, berbobot-u",0.38,0.6432,0.7721,0.2626,0.4533
+"ensemble, berbobot-u",0.39,0.6403,0.7721,0.2639,0.4544
+"ensemble, berbobot-u",0.4,0.6299,0.7721,0.2691,0.4619
+"ensemble, berbobot-u",0.41,0.6229,0.7598,0.2706,0.4614
+"ensemble, berbobot-u",0.42,0.6113,0.7598,0.2756,0.4689
+"ensemble, berbobot-u",0.43,0.6026,0.7451,0.2863,0.4716
+"ensemble, berbobot-u",0.44,0.5928,0.7451,0.2925,0.4793
+"ensemble, berbobot-u",0.45,0.5872,0.7451,0.2949,0.4832
+"ensemble, berbobot-u",0.46,0.5735,0.7059,0.3241,0.4841
+"ensemble, berbobot-u",0.47,0.5626,0.7059,0.3321,0.4928
+"ensemble, berbobot-u",0.48,0.5526,0.701,0.3421,0.5005
+"ensemble, berbobot-u",0.49,0.5417,0.701,0.3491,0.5094
+"ensemble, berbobot-u",0.5,0.5325,0.6642,0.3771,0.5135
+"ensemble, berbobot-u",0.51,0.5203,0.6642,0.386,0.5239
+"ensemble, berbobot-u",0.52,0.5123,0.6642,0.3935,0.5294
+"ensemble, berbobot-u",0.53,0.5021,0.6593,0.4034,0.5383
+"ensemble, berbobot-u",0.54,0.4928,0.6593,0.4111,0.546
+"ensemble, berbobot-u",0.55,0.4815,0.6446,0.4265,0.5547
+"ensemble, berbobot-u",0.56,0.473,0.6446,0.434,0.5627
+"ensemble, berbobot-u",0.57,0.4667,0.6446,0.4403,0.5691
+"ensemble, berbobot-u",0.58,0.4491,0.5539,0.487,0.5817
+"ensemble, berbobot-u",0.59,0.4438,0.5539,0.4925,0.5863
+"ensemble, berbobot-u",0.6,0.4354,0.5343,0.5056,0.593
+"ensemble, u diacak (kontrol)",0.01,0.9899,0.973,0.9875,0.9904
+"ensemble, u diacak (kontrol)",0.02,0.9862,0.973,0.9874,0.9918
+"ensemble, u diacak (kontrol)",0.03,0.979,0.973,0.9848,0.9928
+"ensemble, u diacak (kontrol)",0.04,0.9631,0.973,0.9694,0.9908
+"ensemble, u diacak (kontrol)",0.05,0.9549,0.973,0.9602,0.9889
+"ensemble, u diacak (kontrol)",0.06,0.9426,0.973,0.9468,0.9874
+"ensemble, u diacak (kontrol)",0.07,0.9374,0.973,0.9421,0.9874
+"ensemble, u diacak (kontrol)",0.08,0.9246,0.9632,0.9361,0.9822
+"ensemble, u diacak (kontrol)",0.09,0.9108,0.9632,0.9224,0.981
+"ensemble, u diacak (kontrol)",0.1,0.8978,0.9363,0.9138,0.965
+"ensemble, u diacak (kontrol)",0.11,0.8885,0.9363,0.9051,0.9641
+"ensemble, u diacak (kontrol)",0.12,0.8783,0.9265,0.8974,0.9559
+"ensemble, u diacak (kontrol)",0.13,0.8723,0.9265,0.8923,0.9559
+"ensemble, u diacak (kontrol)",0.14,0.8674,0.9265,0.8872,0.9552
+"ensemble, u diacak (kontrol)",0.15,0.8569,0.8554,0.8513,0.8915
+"ensemble, u diacak (kontrol)",0.16,0.8475,0.8554,0.847,0.8916
+"ensemble, u diacak (kontrol)",0.17,0.8422,0.8407,0.8328,0.8752
+"ensemble, u diacak (kontrol)",0.18,0.8342,0.8407,0.8321,0.8783
+"ensemble, u diacak (kontrol)",0.19,0.8268,0.8407,0.8308,0.8803
+"ensemble, u diacak (kontrol)",0.2,0.8169,0.8358,0.8256,0.8805
+"ensemble, u diacak (kontrol)",0.21,0.8027,0.8358,0.8188,0.8836
+"ensemble, u diacak (kontrol)",0.22,0.7915,0.8284,0.8109,0.8817
+"ensemble, u diacak (kontrol)",0.23,0.7839,0.8284,0.8068,0.8831
+"ensemble, u diacak (kontrol)",0.24,0.7704,0.8088,0.7874,0.8685
+"ensemble, u diacak (kontrol)",0.25,0.7525,0.8088,0.7793,0.8723
+"ensemble, u diacak (kontrol)",0.26,0.747,0.8088,0.7757,0.8725
+"ensemble, u diacak (kontrol)",0.27,0.7361,0.7868,0.7614,0.852
+"ensemble, u diacak (kontrol)",0.28,0.7227,0.7868,0.7556,0.8542
+"ensemble, u diacak (kontrol)",0.29,0.7103,0.7402,0.7309,0.8185
+"ensemble, u diacak (kontrol)",0.3,0.7017,0.7402,0.7282,0.821
+"ensemble, u diacak (kontrol)",0.31,0.6916,0.7402,0.7265,0.8238
+"ensemble, u diacak (kontrol)",0.32,0.679,0.7402,0.7244,0.8285
+"ensemble, u diacak (kontrol)",0.33,0.6728,0.7402,0.721,0.8296
+"ensemble, u diacak (kontrol)",0.34,0.6605,0.7328,0.7144,0.8219
+"ensemble, u diacak (kontrol)",0.35,0.6547,0.7328,0.715,0.825
+"ensemble, u diacak (kontrol)",0.36,0.6451,0.723,0.7072,0.8197
+"ensemble, u diacak (kontrol)",0.37,0.6338,0.723,0.706,0.8243
+"ensemble, u diacak (kontrol)",0.38,0.6272,0.723,0.7034,0.8258
+"ensemble, u diacak (kontrol)",0.39,0.6169,0.6887,0.6897,0.7995
+"ensemble, u diacak (kontrol)",0.4,0.6043,0.6887,0.6858,0.8027
+"ensemble, u diacak (kontrol)",0.41,0.592,0.6789,0.6858,0.8012
+"ensemble, u diacak (kontrol)",0.42,0.5824,0.6789,0.6846,0.8048
+"ensemble, u diacak (kontrol)",0.43,0.5742,0.6324,0.6735,0.7875
+"ensemble, u diacak (kontrol)",0.44,0.5672,0.6324,0.6749,0.7901
+"ensemble, u diacak (kontrol)",0.45,0.5562,0.6324,0.6735,0.7937
+"ensemble, u diacak (kontrol)",0.46,0.5431,0.6225,0.673,0.7932
+"ensemble, u diacak (kontrol)",0.47,0.5318,0.6225,0.6701,0.7973
+"ensemble, u diacak (kontrol)",0.48,0.5193,0.6005,0.6667,0.7889
+"ensemble, u diacak (kontrol)",0.49,0.513,0.6005,0.6663,0.7918
+"ensemble, u diacak (kontrol)",0.5,0.5062,0.5956,0.6629,0.786
+"ensemble, u diacak (kontrol)",0.51,0.5012,0.5956,0.6641,0.7891
+"ensemble, u diacak (kontrol)",0.52,0.4956,0.5956,0.6639,0.7909
+"ensemble, u diacak (kontrol)",0.53,0.4862,0.5172,0.6504,0.7477
+"ensemble, u diacak (kontrol)",0.54,0.4769,0.5172,0.6501,0.7513
+"ensemble, u diacak (kontrol)",0.55,0.4644,0.4877,0.6475,0.741
+"ensemble, u diacak (kontrol)",0.56,0.4573,0.4877,0.6489,0.7453
+"ensemble, u diacak (kontrol)",0.57,0.4482,0.4877,0.6504,0.7497
+"ensemble, u diacak (kontrol)",0.58,0.4352,0.4877,0.6518,0.7556
+"ensemble, u diacak (kontrol)",0.59,0.4265,0.4877,0.6533,0.7605
+"ensemble, u diacak (kontrol)",0.6,0.419,0.4853,0.6554,0.7644
+"model tunggal, standar",0.01,0.985,0.9461,0.4814,0.5115
+"model tunggal, standar",0.02,0.9754,0.9461,0.4644,0.5041
+"model tunggal, standar",0.03,0.9556,0.9461,0.4368,0.4962
+"model tunggal, standar",0.04,0.9453,0.9461,0.4246,0.4944
+"model tunggal, standar",0.05,0.9369,0.9461,0.4144,0.4925
+"model tunggal, standar",0.06,0.9279,0.9461,0.4032,0.4904
+"model tunggal, standar",0.07,0.919,0.9461,0.3916,0.4877
+"model tunggal, standar",0.08,0.8937,0.7549,0.0301,0.2048
+"model tunggal, standar",0.09,0.8882,0.7549,0.0239,0.2041
+"model tunggal, standar",0.1,0.8764,0.7328,0.0103,0.1961
+"model tunggal, standar",0.11,0.8689,0.7328,0.0188,0.1995
+"model tunggal, standar",0.12,0.8573,0.7279,0.0333,0.2063
+"model tunggal, standar",0.13,0.8506,0.7279,0.0403,0.2116
+"model tunggal, standar",0.14,0.834,0.7279,0.0576,0.2255
+"model tunggal, standar",0.15,0.8255,0.7181,0.073,0.2306
+"model tunggal, standar",0.16,0.8195,0.7181,0.0797,0.2338
+"model tunggal, standar",0.17,0.8099,0.7083,0.0903,0.2427
+"model tunggal, standar",0.18,0.7997,0.7083,0.1014,0.2496
+"model tunggal, standar",0.19,0.787,0.7083,0.1147,0.2595
+"model tunggal, standar",0.2,0.7703,0.6495,0.152,0.2728
+"model tunggal, standar",0.21,0.7622,0.6495,0.1602,0.2802
+"model tunggal, standar",0.22,0.7533,0.6348,0.1747,0.2863
+"model tunggal, standar",0.23,0.7472,0.6348,0.1809,0.2925
+"model tunggal, standar",0.24,0.7364,0.6152,0.1986,0.3005
+"model tunggal, standar",0.25,0.7265,0.6152,0.2087,0.3097
+"model tunggal, standar",0.26,0.7207,0.6152,0.2145,0.3156
+"model tunggal, standar",0.27,0.7106,0.598,0.2308,0.3243
+"model tunggal, standar",0.28,0.6998,0.598,0.2419,0.3337
+"model tunggal, standar",0.29,0.6896,0.5735,0.2612,0.3432
+"model tunggal, standar",0.3,0.6817,0.5735,0.2692,0.3504
+"model tunggal, standar",0.31,0.6745,0.5564,0.2798,0.3569
+"model tunggal, standar",0.32,0.6701,0.5564,0.2844,0.3607
+"model tunggal, standar",0.33,0.6624,0.5564,0.2925,0.367
+"model tunggal, standar",0.34,0.6511,0.5221,0.3097,0.3776
+"model tunggal, standar",0.35,0.6465,0.5221,0.3145,0.3815
+"model tunggal, standar",0.36,0.6386,0.4877,0.3279,0.3894
+"model tunggal, standar",0.37,0.6277,0.4877,0.3393,0.3983
+"model tunggal, standar",0.38,0.6207,0.4877,0.3463,0.4053
+"model tunggal, standar",0.39,0.6077,0.4191,0.3682,0.4176
+"model tunggal, standar",0.4,0.5952,0.4191,0.3812,0.428
+"model tunggal, standar",0.41,0.5805,0.3946,0.3991,0.4414
+"model tunggal, standar",0.42,0.572,0.3946,0.4077,0.4499
+"model tunggal, standar",0.43,0.5595,0.3137,0.426,0.4624
+"model tunggal, standar",0.44,0.5545,0.3137,0.4311,0.4667
+"model tunggal, standar",0.45,0.5463,0.3137,0.4397,0.4735
+"model tunggal, standar",0.46,0.5347,0.2279,0.4549,0.4838
+"model tunggal, standar",0.47,0.5265,0.2279,0.4632,0.4913
+"model tunggal, standar",0.48,0.5108,0.1789,0.4812,0.5063
+"model tunggal, standar",0.49,0.5051,0.1789,0.4868,0.512
+"model tunggal, standar",0.5,0.492,0.1544,0.5019,0.5231
+"model tunggal, standar",0.51,0.4844,0.1544,0.5094,0.5306
+"model tunggal, standar",0.52,0.4752,0.1544,0.5188,0.5391
+"model tunggal, standar",0.53,0.467,0.1446,0.5272,0.5467
+"model tunggal, standar",0.54,0.4588,0.1446,0.5356,0.5542
+"model tunggal, standar",0.55,0.4479,0.1422,0.5465,0.5651
+"model tunggal, standar",0.56,0.4379,0.1422,0.5564,0.575
+"model tunggal, standar",0.57,0.4224,0.1422,0.572,0.5906
+"model tunggal, standar",0.58,0.4132,0.1422,0.5814,0.5991
+"model tunggal, standar",0.59,0.4074,0.1422,0.5872,0.605
+"model tunggal, standar",0.6,0.394,0.0637,0.6019,0.6176

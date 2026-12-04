@@ -1,0 +1,29 @@
+{
+ "alpha": 0.1,
+ "target_coverage": 0.9,
+ "seed": 42,
+ "ts": "2026-12-04 16:10:46",
+ "rows": [
+  {
+   "coverage": 0.9157667386609071,
+   "minority_coverage": 0.8888888888888888,
+   "abstain": 0.0,
+   "avg_setsize": 0.9899208063354932,
+   "setup": "in-distribusi (1year\u21921year)"
+  },
+  {
+   "coverage": 0.8764102564102564,
+   "minority_coverage": 0.7328431372549019,
+   "abstain": 0.0,
+   "avg_setsize": 0.9897435897435898,
+   "setup": "transfer (1year\u21925year)"
+  },
+  {
+   "coverage": 0.8965811965811966,
+   "minority_coverage": 0.8957055214723927,
+   "abstain": 0.08205128205128205,
+   "avg_setsize": 1.082051282051282,
+   "setup": "in-dataset (5year\u21925year)"
+  }
+ ]
+}

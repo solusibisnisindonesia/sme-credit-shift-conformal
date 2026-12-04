@@ -1,0 +1,12 @@
+=== Polish: baseline per horizon (imputasi median + dedup) ===
+horizon     n  dedup  missing_sebelum  pos_rate  roc_auc  pr_auc  brier
+  1year  6945     82             5770    0.0390   0.9396  0.7122 0.0196
+  2year 10083     90            12085    0.0395   0.9278  0.7170 0.0200
+  3year 10416     87             9833    0.0473   0.9400  0.6518 0.0281
+  4year  9710     82             8715    0.0528   0.9564  0.7376 0.0269
+  5year  5850     60             4634    0.0697   0.9540  0.7687 0.0303
+
+=== Transfer lintas-horizon ===
+                    setup  n_train  n_test  pos_rate_train  pos_rate_test  roc_auc  pr_auc  brier
+train 1year -> test 5year     6945    5850           0.039         0.0697   0.8935  0.4502 0.0584
+Referensi dalam-dataset 5year: {'setup': 'dalam-dataset 5year', 'roc_auc': 0.954, 'pr_auc': 0.7687, 'brier': 0.0303}

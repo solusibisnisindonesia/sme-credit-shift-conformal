@@ -1,0 +1,8 @@
+{
+ "protokol": "fase6",
+ "catatan": "varian cost-sensitive dari prinsip pertama (bukan reproduksi penuh metode terbit)",
+ "alpha": 0.1,
+ "biaya": "FN:FP:REV=5:1:1",
+ "seed": 42,
+ "ts": "2026-12-04 16:25:36"
+}

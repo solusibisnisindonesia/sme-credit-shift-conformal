@@ -1,0 +1,10 @@
+Target coverage 0.90
+
+                           metode                   setup  coverage  minority_coverage  abstain  avg_setsize
+standar (split kelas-conditional) in-distribusi (1yr→1yr)  0.915767           0.888889 0.000000     0.989921
+standar (split kelas-conditional)      transfer (1yr→5yr)  0.876410           0.732843 0.000000     0.989744
+proposed: dispersi-ternormalisasi in-distribusi (1yr→1yr)  0.915767           0.888889 0.000000     0.989921
+proposed: dispersi-ternormalisasi      transfer (1yr→5yr)  0.876410           0.732843 0.000000     0.989744
+        abstensi low-conf tau=0.5      transfer (1yr→5yr)       NaN                NaN 0.000000          NaN
+        abstensi low-conf tau=0.6      transfer (1yr→5yr)       NaN                NaN 0.001880          NaN
+        abstensi low-conf tau=0.7      transfer (1yr→5yr)       NaN                NaN 0.004274          NaN

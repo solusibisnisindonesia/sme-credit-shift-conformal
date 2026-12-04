@@ -1,0 +1,32 @@
+# Audit Dataset — Eksperimen A (UCI)
+
+Tanggal audit: dijalankan lokal | pandas 3.1.2, numpy 2.5.5
+
+## 1. Taiwanese Bankruptcy Prediction (UCI 572) — level perusahaan
+- Bentuk: 6819 baris × 96 kolom
+- Target `Bankrupt?`: {0: np.int64(6599), 1: np.int64(220)}  (rasio minoritas 3.226%)
+- Missing: 0 | Duplikat baris: 0
+- Fitur numerik: 95 | non-numerik: 0
+- Rentang nilai fitur (min/max sampel): 0.00 / 10000000000.00
+
+## 2. Statlog German Credit (UCI 144) — kredit individu + MATRIKS BIAYA resmi
+- Bentuk: 1000 baris × 21 kolom
+- Target `class`: {1: np.int64(700), 2: np.int64(300)}  (1=good, 2=bad)
+- Missing: 0 | Duplikat: 0
+- Atribut kategorik (A-prefix): 13 | numerik: 7
+- Matriks biaya resmi (dari dokumentasi UCI): salah klasifikasi bad-sebagai-good = 5× lebih mahal (1:5)
+
+## 3. Polish Companies Bankruptcy (UCI 365) — level perusahaan (5 horizon)
+- **1year**: 7027 baris × 65 kolom | target `class`: {0: np.int64(6756), 1: np.int64(271)} (minoritas 3.86%) | missing: 5835 | duplikat: 82
+- **2year**: 10173 baris × 65 kolom | target `class`: {0: np.int64(9773), 1: np.int64(400)} (minoritas 3.93%) | missing: 12157 | duplikat: 90
+- **3year**: 10503 baris × 65 kolom | target `class`: {0: np.int64(10008), 1: np.int64(495)} (minoritas 4.71%) | missing: 9888 | duplikat: 87
+- **4year**: 9792 baris × 65 kolom | target `class`: {0: np.int64(9277), 1: np.int64(515)} (minoritas 5.26%) | missing: 8776 | duplikat: 82
+- **5year**: 5910 baris × 65 kolom | target `class`: {0: np.int64(5500), 1: np.int64(410)} (minoritas 6.94%) | missing: 4666 | duplikat: 60
+
+## Kesesuaian dengan klaim (Opsi A: SME/perusahaan)
+- Taiwanese & Polish = **level perusahaan** → cocok untuk 'SME/company credit risk'.
+- German = kredit **individu** + **matriks biaya resmi** → dipakai untuk kalibrasi fungsi biaya asimetris (dinyatakan sebagai basis biaya, bukan UMKM).
+- Tidak ada dataset publik benar-benar 'UMKM' → klaim dibatasi pada SME/perusahaan.
+- Lisensi: ketiganya **CC BY 4.0** (DOI UCI 572/144/365).
+
+SAVED: C:\Users\mnoor\Riset-2027\eksperimen\data\uci\AUDIT.md
