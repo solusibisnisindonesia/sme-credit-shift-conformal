@@ -7,7 +7,13 @@ os.makedirs(LOG, exist_ok=True)
 ORDER = ["audit_uci.py", "baseline_A.py", "eksperimen_A_fase2.py", "eksperimen_A_fase3.py", "eksperimen_A_fase4.py",
          "eksperimen_A_fase5.py", "eksperimen_A_fase6.py", "eksperimen_A_fase7.py", "eksperimen_A_fase8.py",
          "eksperimen_A_fase9.py", "eksperimen_A_fase10.py", "eksperimen_A_fase11.py", "eksperimen_A_fase12.py",
-         "eksperimen_A_fase13.py", "eksperimen_A_fase14.py"]
+         "eksperimen_A_fase13.py", "eksperimen_A_fase14.py", "eksperimen_A_fase15.py", "eksperimen_A_fase16.py"]
+# Setelan shift kedua (SBA 7(a)) — hanya dijalankan bila berkas data sudah diunduh (lihat data/README.md)
+SBA_FILE = os.path.join(ROOT, "data", "sba", "FOIA_7a_FY2000_FY2009_asof_260930.csv")
+if os.path.exists(SBA_FILE):
+    ORDER += ["eksperimen_A_fase17_sba.py", "eksperimen_A_fase17b_sensitivitas.py", "figur_sba.py"]
+else:
+    print("[lewati] data SBA tidak ada; fase 17/17b/figur_sba tidak dijalankan (lihat data/README.md)")
 status = {}
 for s in ORDER:
     t0 = time.time()

@@ -1,0 +1,4 @@
+set,err_rate,auc_u,auc_margin,spearman_u_margin
+in-distribution (FY2000-04),0.0723,0.5462,0.8281,0.7174
+shift A (FY2006-08),0.2935,0.6259,0.7529,0.5791
+shift B (FY2009),0.4153,0.6656,0.7218,0.7605

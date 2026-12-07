@@ -1,0 +1,4 @@
+set,brier_raw,brier_iso,ece_raw,ece_iso,mean_pred_iso,default_rate
+in-distribution (FY2000-04),0.0522,0.052,0.0103,0.0049,0.1598,0.1574
+shift A (FY2006-08),0.1457,0.1469,0.076,0.0785,0.3368,0.3366
+shift B (FY2009),0.1753,0.1849,0.173,0.1896,0.3071,0.149

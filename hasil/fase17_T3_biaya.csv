@@ -1,0 +1,4 @@
+set,ec_t05_raw,ec_t05_cal,ec_tstar_cal,oracle_t,ec_oracle,ec_all_approve
+in-distribution (FY2000-04),0.2329,0.2173,0.1631,0.18,0.1626,0.787
+shift A (FY2006-08),0.5974,0.5674,0.3763,0.03,0.3298,1.6827
+shift B (FY2009),0.4673,0.4627,0.5159,0.42,0.4514,0.7452

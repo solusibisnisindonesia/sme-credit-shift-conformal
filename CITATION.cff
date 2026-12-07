@@ -8,10 +8,10 @@ authors:
     orcid: "https://orcid.org/0000-0001-5160-1656"
     affiliation: "Program Studi Bisnis Digital, Fakultas Ekonomi, Universitas Graha Nusantara, Padangsidimpuan, North Sumatra, Indonesia"
 repository-code: "https://github.com/solusibisnisindonesia/sme-credit-shift-conformal"
-doi: "10.5281/zenodo.24939292"
+doi: "10.5281/zenodo.24939291"
 license: MIT
-version: "1.0.1"
-date-released: "2026-12-07"
+version: "1.1.0"
+date-released: "2026-12-08"
 keywords:
   - credit risk
   - small and medium enterprises
@@ -22,6 +22,6 @@ keywords:
 abstract: >-
   Experiment code, configuration, result tables and execution logs for a study
   of cost-sensitive, calibrated and conformal credit-risk prediction for SME/company
-  data under a cross-horizon distribution-shift proxy. All experiments run on four
-  public CC BY 4.0 UCI datasets with a fixed seed; running the pipeline reproduces
+  data under a cross-horizon distribution-shift proxy and a temporal shift in U.S. SBA 7(a) loans. Experiments run on four
+  public CC BY 4.0 UCI datasets and one public-domain loan file with a fixed seed; running the pipeline reproduces
   the published result tables.

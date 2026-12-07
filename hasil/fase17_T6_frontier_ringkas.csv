@@ -1,0 +1,9 @@
+scheme,set,alpha,coverage,cov_default,review,exp_cost
+"ensemble, dispersion-weighted",shift A (FY2006-08),0.03,0.9086,0.9785,0.648,0.7664
+"ensemble, dispersion-weighted",shift B (FY2009),0.01,0.9421,0.9824,0.8776,0.946
+"ensemble, standard",shift A (FY2006-08),0.01,0.9355,0.9912,0.7778,0.8542
+"ensemble, standard",shift B (FY2009),,0.8624,,,
+"ensemble, u permuted",shift A (FY2006-08),0.11,0.9007,0.9554,0.81,0.8846
+"ensemble, u permuted",shift B (FY2009),0.08,0.9089,0.9688,0.8876,0.9639
+"single, standard",shift A (FY2006-08),0.02,0.9141,0.9735,0.3443,0.466
+"single, standard",shift B (FY2009),0.01,0.9011,0.9883,0.568,0.6739
